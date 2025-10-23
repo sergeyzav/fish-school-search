@@ -53,8 +53,12 @@ time:  0.1240992546081543 sec
 
 **Visualization:**
 
-![Algorithm Visualization for Test 1](images/test1.png)
-![Algorithm Animation for Test 1](images/test1.gif)
+<p align="center">
+  <img src="images/test1.png" alt="Algorithm Visualization for Test 1">
+</p>
+<p align="center">
+  <img src="images/test1.gif" alt="Algorithm Animation for Test 1">
+</p>
 
 ---
 
@@ -80,8 +84,12 @@ time:  0.1242971420288086 sec
 
 **Visualization:**
 
-![Algorithm Visualization for Test 2](images/test2.png)
-![Algorithm Animation for Test 2](images/test2.gif)
+<p align="center">
+  <img src="images/test2.png" alt="Algorithm Visualization for Test 2">
+</p>
+<p align="center">
+  <img src="images/test2.gif" alt="Algorithm Animation for Test 2">
+</p>
 
 ---
 
@@ -111,8 +119,12 @@ time:  0.11975598335266113 sec
 
 **Visualization:**
 
-![Algorithm Visualization for Test 3](images/test3.png)
-![Algorithm Animation for Test 3](images/test3.gif)
+<p align="center">
+  <img src="images/test3.png" alt="Algorithm Visualization for Test 3">
+</p>
+<p align="center">
+  <img src="images/test3.gif" alt="Algorithm Animation for Test 3">
+</p>
 
 ---
 
@@ -143,8 +155,12 @@ time:  0.16313791275024414 sec
 
 **Visualization:**
 
-![Algorithm Visualization for Test 4](images/test4.png)
-![Algorithm Animation for Test 4](images/test4.gif)
+<p align="center">
+  <img src="images/test4.png" alt="Algorithm Visualization for Test 4">
+</p>
+<p align="center">
+  <img src="images/test4.gif" alt="Algorithm Animation for Test 4">
+</p>
 
 ---
 
@@ -173,8 +189,12 @@ value at FSS maximum:  19.208371345672216
 
 **Visualization:**
 
-![Algorithm Visualization for Test 5](images/test5.png)
-![Algorithm Animation for Test 5](images/test5.gif)
+<p align="center">
+  <img src="images/test5.png" alt="Algorithm Visualization for Test 5">
+</p>
+<p align="center">
+  <img src="images/test5.gif" alt="Algorithm Animation for Test 5">
+</p>
 
 ---
 
@@ -205,4 +225,6 @@ time:  0.687190055847168 sec
 **Visualization:**
 
 *(Note: 4D function visualization is not available, this is a 2D representation of convergence)*
-![Algorithm Visualization for Test 6](images/test6.png)
+<p align="center">
+  <img src="images/test6.png" alt="Algorithm Visualization for Test 6">
+</p>
