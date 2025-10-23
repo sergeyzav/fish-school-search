@@ -8,10 +8,10 @@ import convergence
 
 
 def cmp(point, max_val, fss_point, fss_max_value, fss):
-    print("теоритический максимум: ", point)
-    print("значение в точке максимума: ", max_val)
-    print("максимум найденный FSS: ", fss_point)
-    print("значение в максимуме FSS: ", fss_max_value)
+    print("theoretical maximum: ", point)
+    print("value at maximum point: ", max_val)
+    print("maximum found by FSS: ", fss_point)
+    print("value at FSS maximum: ", fss_max_value)
     print("|x' - x|: ", max(np.abs(fss_point - point)))
     print("|f(x') - f(x)| :", np.abs(fss_max_value - max_val))
     print("time: ", fss.time, "sec")
@@ -29,8 +29,8 @@ def test_1():
         func=lambda x: -0.1 * (x[0] * x[0] + x[1] * x[1]) + 20,
     )
 
-    # v = visualization.Visualization(fss.history())
-    #     # v.start(saved=True, filename="test_1.mp4")
+    v = visualization.Visualization(fss.history())
+    v.start(saved=True, filename="images/test1.gif")
     f, x = fss.max()
     cmp(np.array([0,0]), 20, x, f, fss)
     c = convergence.Convergence(fss.history(), 20)
@@ -48,6 +48,8 @@ def test_2():
         func=lambda x: 10 * (np.sin(0.1*x[0]) + np.sin(0.1*x[1])) + 20,
     )
 
+    v = visualization.Visualization(fss.history())
+    v.start(saved=True, filename="images/test2.gif")
     f, x = fss.max()
     cmp(np.array([10*np.pi/2, 10*np.pi/2]), 40, x, f, fss)
     c = convergence.Convergence(fss.history(), 40)
@@ -67,6 +69,9 @@ def test_3():
         weight_scale=50,
         func=lambda x: 200 - rosenbrock_func(x[0], x[1]),
     )
+
+    v = visualization.Visualization(fss.history())
+    v.start(saved=True, filename="images/test3.gif")
 
     f, x = fss.max()
     cmp(np.array([0, 0]), 200, x, f, fss)
@@ -109,6 +114,9 @@ def test_4():
         func=lambda x: 20 - ackley_func(x[0], x[1]),
     )
 
+    v = visualization.Visualization(fss.history())
+    v.start(saved=True, filename="images/test4.gif")
+
     f, x = fss.max()
     cmp(np.array([0, 0]), 20, x, f, fss)
     c = convergence.Convergence(fss.history(), 20)
@@ -128,6 +136,9 @@ def test_5():
         weight_scale=50,
         func=lambda x: holder_func(x[0], x[1]),
     )
+
+    v = visualization.Visualization(fss.history())
+    v.start(saved=True, filename="images/test5.gif")
 
     f, x = fss.max()
     cmp(np.array([8.05502, -9.66459]), 19.2085, x, f, fss)
