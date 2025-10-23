@@ -108,7 +108,7 @@ class FishSchoolSearch:
 
     def __init_population(self) -> [__Fish]:
         r"""
-        Инициализирует популяцию рыбок
+        Initializes the fish population
         :return:
         :rtype:
         """
@@ -116,7 +116,7 @@ class FishSchoolSearch:
 
     def __generate_new_fish(self) -> __Fish:
         r"""
-        Генерирует рыбку
+        Generates a new fish
         :return:
         :rtype:
         """
@@ -129,7 +129,7 @@ class FishSchoolSearch:
 
     def __individual_movement(self, fish: __Fish, individual_step: np.core.float64) -> __Fish:
         r"""
-        Индивидуальное плаванье рыбки
+        Individual swimming of a fish
         :param fish:
         :type fish:
         :param individual_step:
@@ -160,7 +160,7 @@ class FishSchoolSearch:
 
     def __fish_in_shape(self, point: np.core.ndarray) -> bool:
         r"""
-        Возращает True если точка внутри области, иначе False
+        Returns True if the point is within the search space, otherwise False
         :param point:
         :type point:
         :return:
@@ -175,7 +175,7 @@ class FishSchoolSearch:
 
     def fitness(self, x: np.core.ndarray) -> np.core.float64:
         r"""
-        Фитнесс функция
+        Fitness function
         :param x:
         :type x:
         :return:
@@ -185,7 +185,7 @@ class FishSchoolSearch:
 
     def __feeding(self, fish: __Fish) -> __Fish:
         r"""
-        Кормление рыбки
+        Fish feeding
         :param fish:
         :type fish:
         :return:
@@ -204,7 +204,7 @@ class FishSchoolSearch:
 
     def __search_max_individual_delta_fitness(self) -> np.core.float64:
         r"""
-        Поиск максимального значения дельта-функции
+        Search for the maximum delta-fitness value
         :return:
         :rtype:
         """
@@ -212,7 +212,7 @@ class FishSchoolSearch:
 
     def __get_instinct_average_weighted(self) -> np.core.ndarray:
         r"""
-        Подсчет среднего взвешенного индивидуальных движений
+        Calculation of the weighted average of individual movements
 
         :return:
         :rtype:
@@ -231,7 +231,7 @@ class FishSchoolSearch:
 
     def __instinct_swim(self, fish: __Fish, instinct_average: np.core.ndarray) -> __Fish:
         r"""
-        Инстинкитвное плавание рыбки
+        Instinctive swimming of a fish
         :param fish:
         :type fish:
         :param instinct_average:
@@ -248,7 +248,7 @@ class FishSchoolSearch:
 
     def __search_barycentre(self) -> np.core.ndarray:
         r"""
-        Поиск центра тяжести системы
+        Search for the barycenter of the system
         :return:
         :rtype:
         """
@@ -266,7 +266,7 @@ class FishSchoolSearch:
 
     def __sum_weight(self) -> np.core.ndarray:
         r"""
-        Суммарный вес всех рыб
+        The total weight of all fish
         :return:
         :rtype:
         """
@@ -274,7 +274,7 @@ class FishSchoolSearch:
 
     def __collective_swim(self, fish: __Fish) -> __Fish:
         r"""
-        Коллективно-волевое плавание рыбки
+        Collective-volitive swimming of a fish
         :param fish:
         :type fish:
         :return:
@@ -306,7 +306,7 @@ class FishSchoolSearch:
     @staticmethod
     def __distance(fist_point: np.core.ndarray, second_point: np.core.ndarray) -> np.core.float64:
         r"""
-        Евклидовое растояниу между двумя точками
+        Euclidean distance between two points
         :param fist_point:
         :type fist_point:
         :param second_point:
